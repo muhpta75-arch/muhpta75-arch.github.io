@@ -23,25 +23,17 @@
   <p>Ini website pertamaku dan I love Husna 💕 .</p>
   <p><button onclick="alert('Makasih sudah mampir sayang! 😘 💕')">tap</button></p>
 <button onclick="tambahLove()">❤️ Love</button>
+  <button onclick="resetLove()">🫠 Reset</button>
 <p>Jumlah love: <span id="angka">0</span></p>
+  
 
 <script>
   let love = 0;
 
   function tambahLove() {
     love = love + 1;
+    Reset = love = 0;
     document.getElementById("angka").textContent = love;
-  }
-</script>
-  <button onclick="resetLove()">🫠 Reset</button>
-<p>Jumlah reset: <span id="angka">0</span></p>
-
-<script>
-  let reset = 0;
-
-  function resetLove() {
-    reset = reset 0;
-    document.getElementById("angka").textContent = reset;
   }
 </script>
 </body>
