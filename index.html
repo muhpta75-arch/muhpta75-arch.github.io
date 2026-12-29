@@ -39,8 +39,10 @@
     }
   function resetLove() {
     love = 0;
-    "pesan" = "";
     document.getElementById("angka").textContent = love;
+    if (love = 0) {
+      document.getElementById("pesan").textContent = "";
+    }
   }
 </script>
 </body>
