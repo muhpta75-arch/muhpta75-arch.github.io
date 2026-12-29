@@ -36,13 +36,13 @@
     if (love >= 5) {
       document.getElementById("pesan").textContent = "Wah, love-nya banyak! 🥰";
     }
-      if (love = 0) {
-      document.getElementById("pesan").textContent = "...";
-      }
     }
   function resetLove() {
     love = 0;
     document.getElementById("angka").textContent = love;
+    if (love = 0) {
+      document.getElementById("pesan").textContent = "...";
+    }
   }
 </script>
 </body>
