@@ -30,12 +30,13 @@
 <script>
   let love = 0;
 
-  function tambahLove() {
+    function tambahLove() {
     love = love + 1;
     document.getElementById("angka").textContent = love;
-  if (love >= 5) {
-  document.getElementById("pesan").textContent = "Wah, love-nya banyak! 🥰";
-  }
+    if (love >= 5) {
+      document.getElementById("pesan").textContent = "Wah, love-nya banyak! 🥰";
+    }
+    }
   function resetLove() {
     love = 0;
     document.getElementById("angka").textContent = love;
